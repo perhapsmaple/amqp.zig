@@ -6,6 +6,7 @@ const std = @import("std");
 pub const wire = struct {
     pub const frame = @import("wire/frame.zig");
     pub const field_table = @import("wire/field_table.zig");
+    pub const content = @import("wire/content.zig");
     pub const primitives = @import("wire/primitives.zig");
 };
 
