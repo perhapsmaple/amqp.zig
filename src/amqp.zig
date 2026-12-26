@@ -15,6 +15,7 @@ pub const protocol = @import("protocol/spec.zig");
 
 pub const errors = @import("errors.zig");
 pub const sasl = @import("sasl.zig");
+pub const uri = @import("uri.zig");
 
 test {
     _ = @import("protocol/tests.zig");
