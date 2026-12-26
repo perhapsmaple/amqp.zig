@@ -10,7 +10,11 @@ pub const wire = struct {
     pub const primitives = @import("wire/primitives.zig");
 };
 
+/// Generated AMQP methods. Public for tests and tools; not a stable API.
+pub const protocol = @import("protocol/spec.zig");
+
 test {
+    _ = @import("protocol/tests.zig");
     std.testing.refAllDecls(@This());
     std.testing.refAllDecls(wire);
 }
