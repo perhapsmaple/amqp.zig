@@ -13,6 +13,8 @@ pub const wire = struct {
 /// Generated AMQP methods. Public for tests and tools; not a stable API.
 pub const protocol = @import("protocol/spec.zig");
 
+pub const errors = @import("errors.zig");
+
 test {
     _ = @import("protocol/tests.zig");
     std.testing.refAllDecls(@This());
