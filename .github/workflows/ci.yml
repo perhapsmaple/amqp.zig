@@ -21,6 +21,7 @@ jobs:
         with:
           version: 0.17.0
       - run: zig build fmt
+      - run: zig build codegen-check
 
   test:
     strategy:
